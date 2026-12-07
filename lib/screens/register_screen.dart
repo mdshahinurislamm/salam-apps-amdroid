@@ -4,6 +4,7 @@ import '../providers/auth_provider.dart';
 import '../providers/language_provider.dart';
 import 'dashboard_screen.dart';
 import 'otp_screen.dart';
+import '../widgets/legal_links.dart';
 
 // ─── Age group options ────────────────────────────────────────────────────────
 const _ageGroups = [
@@ -571,7 +572,17 @@ class _RegisterScreenState extends State<RegisterScreen> {
                               : Text(
                                   isAr ? 'إنشاء الحساب' : 'Create Account'),
                         ),
-                        const SizedBox(height: 20),
+                        const SizedBox(height: 8),
+                        Text(
+                          isAr
+                              ? 'بإنشاء حساب فإنك توافق على شروط الخدمة وسياسة الخصوصية.'
+                              : 'By creating an account you agree to the Terms of Service and Privacy Policy.',
+                          textAlign: TextAlign.center,
+                          style: TextStyle(
+                              color: Colors.grey.shade600, fontSize: 12.5),
+                        ),
+                        LegalLinks(isAr: isAr),
+                        const SizedBox(height: 12),
 
                         // ── Back to login ───────────────────────────────────
                         Row(

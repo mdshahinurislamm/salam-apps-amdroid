@@ -4,6 +4,7 @@ import '../models/user_model.dart';
 import '../providers/auth_provider.dart';
 import '../providers/language_provider.dart';
 import 'login_screen.dart';
+import '../widgets/legal_links.dart';
 
 // Age group options (same as register screen)
 const _ageGroups = [
@@ -849,7 +850,9 @@ class _AccountTab extends StatelessWidget {
               ),
             ],
           ),
-          const SizedBox(height: 24),
+          const SizedBox(height: 12),
+          LegalLinks(isAr: isAr),
+          const SizedBox(height: 12),
 
           // Danger zone
           Container(

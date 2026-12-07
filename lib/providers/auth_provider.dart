@@ -7,7 +7,7 @@ import '../services/api_service.dart';
 
 class AuthProvider extends ChangeNotifier {
   static const _platform =
-      MethodChannel('com.example.flutter_application_1/paths');
+      MethodChannel('org.salaminstitute.apps/paths');
 
   final ApiService _api = ApiService();
 

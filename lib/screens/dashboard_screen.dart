@@ -25,7 +25,7 @@ class DashboardScreen extends StatefulWidget {
 
 class _DashboardScreenState extends State<DashboardScreen> {
   static const _platform =
-      MethodChannel('com.example.flutter_application_1/paths');
+      MethodChannel('org.salaminstitute.apps/paths');
 
   final ApiService _api = ApiService();
   late final PdfCacheService _pdfCache =

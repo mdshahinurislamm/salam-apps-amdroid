@@ -1,0 +1,25 @@
+APP NAME (max 30):
+Salam Apps
+
+SHORT DESCRIPTION (max 80):
+Peacebuilding & forgiveness books from Salam Institute, in English & Arabic
+
+FULL DESCRIPTION:
+Salam Apps brings the educational resources of Salam Institute for Peace and Justice to your phone.
+
+Salam Institute promotes pluralism, nonviolence and human rights with an authentic Islamic and interfaith voice, working to bridge the gap between Muslim and non-Muslim communities. This app makes its guides and books easy to read anywhere.
+
+FEATURES
+• Library of books and guides, such as the Pathways to Forgiveness Trainer's Guide
+• Read in English or Arabic - switch language with one tap
+• Realistic page-flip PDF reader with page search
+• Content shown for your selected age group
+• Downloads are cached on your device for faster reopening
+• Secure account with email verification, password reset and in-app account deletion
+
+ABOUT SALAM INSTITUTE
+Salam Institute's programs include peacebuilding training, inter-religious and intra-religious dialogue, development and relief, education and curricular development, and research and evaluation. Its vision is a just, inclusive and peaceful world where diversity is embraced as a strength.
+
+Privacy policy: https://apps.salaminstitute.org/privacy-policy
+Terms: https://apps.salaminstitute.org/terms-of-service
+Delete account: https://apps.salaminstitute.org/delete-account

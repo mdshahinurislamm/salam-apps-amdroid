@@ -1,11 +1,11 @@
-package com.example.flutter_application_1
+package org.salaminstitute.apps
 
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
 
 class MainActivity : FlutterActivity() {
-    private val CHANNEL = "com.example.flutter_application_1/paths"
+    private val CHANNEL = "org.salaminstitute.apps/paths"
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)

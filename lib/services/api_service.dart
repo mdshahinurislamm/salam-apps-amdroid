@@ -5,7 +5,7 @@ import '../models/post_model.dart';
 import '../models/banner_model.dart';
 
 class ApiService {
-  static const String _baseUrl = 'https://larapress.org/salam/api';
+  static const String _baseUrl = 'https://apps.salaminstitute.org/api';
 
   late final Dio _authDio;
 

@@ -6,6 +6,7 @@ import 'register_screen.dart';
 import 'dashboard_screen.dart';
 import 'otp_screen.dart';
 import 'forgot_password_screen.dart';
+import '../widgets/legal_links.dart';
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
@@ -300,6 +301,8 @@ class _LoginScreenState extends State<LoginScreen> {
                             ),
                           ),
                         ),
+                        const SizedBox(height: 12),
+                        LegalLinks(isAr: isAr),
                       ],
                     ),
                   ),
